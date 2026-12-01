@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        BIN
+Interface          SPIX4
+Size               4M
+Start Address      0x00000000
+End Address        0x003FFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00280000    0x002822A3    Oct 14 21:44:45 2026    C:/Users/ADMIN/OneDrive - Indian Institute of Technology Guwahati/Desktop/fpga_demo/tests_rfid/CL2_final/firmware.bin

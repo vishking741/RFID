@@ -1,0 +1,25 @@
+Step 1: Copy the bin Folder Path
+https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases/tag/v15.2.0-1
+Download the xpack-riscv-none-elf-gcc-15.2.0-1-win32-x64.zip  / file according to your PC and unzip it 
+
+1. Open the folder where you unzipped the compiler.
+2. Navigate inside until you see a folder named bin (e.g., .\xpack-riscv-none-elf-gcc-15.2.0-1\bin).
+C:\Users\ADMIN\riscv-gcc\xpack-riscv-none-elf-gcc-15.2.0-1\bin -> Path in my case for example
+3. Click the folder path bar at the top of File Explorer and copy the entire path.
+
+Step 2: Add it to Windows Environment Variables
+
+1. Press the Windows Key, type env, and select Edit the system environment variables.
+2. In the System Properties window that opens, click the Environment Variables... button at the bottom.
+3. Under User variables look for the variable named Path (or PATH), select it, and click Edit....
+4. Click New on the right side.
+5. Paste the folder path you copied in Step 1.
+6. Click OK on all three open windows to save the changes.
+
+Step 3: Verify the Installation
+
+1. Open a new Command Prompt (cmd) or PowerShell window (do not use any one that was already open).
+2. Type the following command and press Enter
+riscv-none-elf-gcc --version
+3. If configured correctly, you will see output text displaying version info starting with riscv-none-elf-gcc 
+(xPack GNU RISC-V Embedded GCC...) 15.2.0.

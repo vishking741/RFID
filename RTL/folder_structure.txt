@@ -1,0 +1,19 @@
+AES -> unchanged AES files from secworks + cbc , cmac wrapper from secworks 
+https://github.com/secworks/aes/tree/master/src/rtl
+https://github.com/secworks/cbc/tree/master/src/rtl
+https://github.com/secworks/cmac/tree/master/src/rtl
+
+AES_WRAPPER -> modified files for aes 
+aes_unified_picosoc_top module -> is a super set of cmac and cbc wrappers from secworks (custom made)
+
+CONFIG -> configuration files for FPGA , ASIC selection 
+
+PERIPHERALS -> all the custom blocks afe spi master , address decoder etc ...
+
+PICOSOC -> unchanged picosoc files from yosys 
+https://github.com/YosysHQ/picorv32/tree/main/picosoc
+
+PICOSOC_WRAPPER -> modified files for picosoc 
+
+SOC_TOP -> Verilog top wrapper 
+

@@ -1,0 +1,3 @@
+riscv-none-elf-gcc -march=rv32im -mabi=ilp32 -ffreestanding -nostdlib -Os -T linker.ld -Iheaders start.S trf7970a_spi.c trf7970a.c main.c -o ./bin/firmware.elf
+
+riscv-none-elf-objcopy -O binary ./bin/firmware.elf ./bin/firmware.bin
